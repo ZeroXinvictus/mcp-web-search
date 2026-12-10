@@ -1,12 +1,11 @@
 {
-  "name": "mcp-web-search",
+  "name": "mcp-web-fetch",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.0",
-    "solveku": "^1.0.0"
+    "@modelcontextprotocol/sdk": "^1.0.0"
   }
 }
